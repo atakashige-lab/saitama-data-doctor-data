@@ -1,0 +1,4 @@
+case,beneficiaries_per_day,through_passengers_per_day,delay_minutes,time_value_yen_per_min,days_per_year,benefit_oku_yen,loss_oku_yen,cost_oku_yen,bc
+楽観,40000,150000,1.0,35,280,,,,1.1
+中央,30000,200000,1.5,35,280,29,29,22,0.57
+悲観,20000,250000,2.0,35,280,,,,0.3
